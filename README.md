@@ -41,11 +41,9 @@ graph TB
 ### Hasse Diagram
 ```mermaid
 graph TB
-    "{1}" --> "{1,2}"
-    "{2}" --> "{1,2}"
-```
+  A["{1}"] --> C["{1,2}"]
+  B["{2}"] --> C["{1,2}"]
 
----
 
 ## Example 3: Natural Numbers (ℕ, ≤)
 
