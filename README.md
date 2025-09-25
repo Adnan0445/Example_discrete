@@ -10,7 +10,6 @@ This repo contains examples of **extremal elements**:
 + their relationships (combos)
 
 ---
-
 ## Example 1: Divisibility on {1,2,3,6}
 
 - **Maximal**: {2, 3, 6}  
