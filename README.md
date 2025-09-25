@@ -39,10 +39,18 @@ graph TB
 - **Least**: None  
 
 ### Hasse Diagram
+
 ```mermaid
 graph TB
-  A["{1}"] --> C["{1,2}"]
-  B["{2}"] --> C["{1,2}"]
+  A["{1}"]
+  B["{2}"]
+  C["{1,2}"]
+
+  A --> C
+  B --> C
+'''
+
+---
 
 
 ## Example 3: Natural Numbers (ℕ, ≤)
