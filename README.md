@@ -29,3 +29,37 @@ graph TB
     1 --> 3
     2 --> 6
     3 --> 6
+## Example 2: Subset Inclusion on { {1}, {2}, {1,2} }
+
+- **Maximal**: {1,2}  
+- **Minimal**: {1}, {2}  
+- **Greatest**: {1,2}  
+- **Least**: None  
+
+### Hasse Diagram
+```mermaid
+graph TB
+    "{1}" --> "{1,2}"
+    "{2}" --> "{1,2}"
+```
+## Example 3: Natural Numbers (ℕ, ≤)
+
+- **Maximal**: None  
+- **Minimal**: 0  
+- **Greatest**: None  
+- **Least**: 0  
+- **Upper bound of {2,5}**: any n ≥ 5  
+- **Lower bound of {2,5}**: any n ≤ 2  
+
+### ASCII Hasse View
+```
+0 < 1 < 2 < 3 < 4 < 5 < ...
+```
+## Combos (Relationships)
+
+- If **greatest element** exists → it is **maximal**.  
+- If **least element** exists → it is **minimal**.  
+- A poset can have **many maximal/minimal**, but **at most one greatest/least**.  
+- Every **greatest = upper bound**, every **least = lower bound**.  
+- **Supremum (LUB)** = least among upper bounds.  
+- **Infimum (GLB)** = greatest among lower bounds.  
