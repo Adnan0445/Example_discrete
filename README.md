@@ -1,5 +1,3 @@
-# Example_discrete
-Extremal elements of a partially ordered sets examples 1) Maximal 2) Minimal 3) Greatest 4) Least 5) Upper Bound 6) Lower Bound   Plus their combos
 # Extremal Elements in Partially Ordered Sets
 
 This repo contains examples of **extremal elements**:
@@ -22,13 +20,17 @@ This repo contains examples of **extremal elements**:
 - **Upper bound of {2,3}**: 6  
 - **Lower bound of {2,3}**: 1  
 
-### Hasse Diagram (Mermaid)
+### Hasse Diagram
 ```mermaid
 graph TB
     1 --> 2
     1 --> 3
     2 --> 6
     3 --> 6
+```
+
+---
+
 ## Example 2: Subset Inclusion on { {1}, {2}, {1,2} }
 
 - **Maximal**: {1,2}  
@@ -42,6 +44,9 @@ graph TB
     "{1}" --> "{1,2}"
     "{2}" --> "{1,2}"
 ```
+
+---
+
 ## Example 3: Natural Numbers (ℕ, ≤)
 
 - **Maximal**: None  
@@ -51,10 +56,13 @@ graph TB
 - **Upper bound of {2,5}**: any n ≥ 5  
 - **Lower bound of {2,5}**: any n ≤ 2  
 
-### ASCII Hasse View
+### ASCII Diagram
 ```
 0 < 1 < 2 < 3 < 4 < 5 < ...
 ```
+
+---
+
 ## Combos (Relationships)
 
 - If **greatest element** exists → it is **maximal**.  
